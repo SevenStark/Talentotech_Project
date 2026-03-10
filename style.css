@@ -1,0 +1,131 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#f4f6f8;
+}
+
+/*esto es lo que quita la barra vertical de scroll*/
+body::-webkit-scrollbar {
+  display: none;
+}
+
+
+.hero{
+height:70vh;
+background:url("https://images.unsplash.com/photo-1501117716987-c8e1ecb2101a") center/cover no-repeat;
+position:relative;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.overlay{
+position:absolute;
+width:100%;
+height:100%;
+box-shadow: 0 10px 20px rgba(8, 7, 7, 0.456);
+border-radius: 0px 0px 25px 25px;
+}
+
+.overlay img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius:0px 0px 25px 25px;
+}
+
+.hero-content{
+position:relative;
+color:white;
+text-align:left;
+max-width:900px;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:30px;
+text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.734);
+}
+
+.search-bar{
+display:flex;
+gap:10px;
+background:#ffffff8f;
+padding:15px;
+border-radius:12px;
+box-shadow:0 10px 20px rgba(0, 0, 0, 0.766);
+}
+
+.search-bar input,
+.search-bar select{
+padding:10px;
+border:none;
+border-radius:6px;
+background:#333;
+color:white;
+}
+
+.search-bar button{
+background:#d6a87b;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+cursor:pointer;
+}
+
+
+.hotels{
+padding:60px;
+text-align:center;
+}
+
+.hotels h2{
+margin-bottom:40px;
+font-size:28px;
+}
+
+
+.hotel-container{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+}
+
+.hotel-card{
+width:230px;
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.15);
+transition:0.3s;
+}
+
+.hotel-card:hover{
+transform:translateY(-8px);
+}
+
+.hotel-card img{
+width:100%;
+height:160px;
+object-fit:cover;
+}
+
+.hotel-info{
+padding:15px;
+text-align:left;
+}
+
+.hotel-info h3{
+font-size:16px;
+margin-bottom:5px;
+}
+
+.hotel-info p{
+color:#888;
+}
